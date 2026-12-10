@@ -1,31 +1,23 @@
-Tool used: ChatGPT
+1. Email to Manager
+- Tool used: ChatGPT
+- Prompt before: write me an email for my boss
+- Result before: Too generic and guessed the wrong topic (a delayed lamp project instead of a company move).
+- Prompt after: rewrite the email ask Marek, my manager, how Lumio's move to Magrathea will work (exact date and time, what everyone has to prepare, what is covered…)
+- Result after: Accurate, direct, and asks the right logistical questions about the relocation.
+- What made the difference: Adding specific context (Lumio's move to Magrathea), naming the manager (Marek), and listing exact logistics questions turned a random guess into a clear, actionable email.
 
-Original prompt: Now i need you to write the following things
+2. Dinner Idea
+- Tool used: ChatGPT
+- Prompt before: dinner idea
+- Result before: A multi-course menu that takes too long to cook and doesn't fit a busy moving day.
+- Prompt after: for dinner i need a meal for my household of 4, including 2 children, quick to make between two moving boxes
+- Result after: Quick (25-minute one-pan meal), kid-friendly, and practical while packing boxes.
+- What made the difference: Specifying household size, kids, time/effort limits, and the busy moving-day setting shifted the output from an impractical multi-course menu to a fast, realistic meal.
 
-write me an email for my boss
-
-dinner idea
-
-explain pensions write it at the code box
-
-Result:
-
-Email: Too generic and guessed the wrong topic (a delayed lamp project instead of a company move).
-
-Dinner idea: A multi-course menu that takes too long to cook and doesn't fit a busy moving day.
-
-Pensions explanation: Dry, textbook-style, and not suitable for a child.
-
-Improved prompt:
-rewrite the email ask Marek, my manager, how Lumio's move to Magrathea will work (exact date and time, what everyone has to prepare, what is covered…), for dinner i need a meal for my household of 4, including 2 children, quick to make between two moving boxes, and for pensions: explain them simply to my 9-year-old, who is asking me why their grandmother doesn't work any more.
-
-Result:
-
-Email: Accurate, direct, and asks the right logistical questions about the relocation.
-
-Dinner idea: Quick (25-minute one-pan meal), kid-friendly, and practical while packing boxes.
-
-Pensions explanation: Simple and relatable, using a story about Grandma that fits a 9-year-old.
-
-What made the difference:
-Adding specific context, constraints, and target audience details transformed the outputs from generic templates into tailored, practical responses.
+3. Explain Pensions
+- Tool used: ChatGPT
+- Prompt before: explain pensions write it at the code box
+- Result before: Dry, textbook-style, and not suitable for a child.
+- Prompt after: for pensions: explain them simply to my 9-year-old, who is asking me why their grandmother doesn't work any more.
+- Result after: Simple and relatable, using a story about Grandma that fits a 9-year-old.
+- What made the difference: Setting the exact audience (a 9-year-old) and a real-life scenario (why Grandma no longer works) replaced dry textbook jargon with a simple, relatable story.
